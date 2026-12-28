@@ -14,7 +14,7 @@ TF-IDF (with custom text cleaning) and a classifier in one scikit-learn `Pipelin
 ## Data and limitations
 SMS Phishing Dataset (Mishra & Soni), https://data.mendeley.com/datasets/f45bkkt8pr . Ham = 0, smishing = 1, spam is excluded.
 
-English only. Scores on this dataset do not show accuracy on new or local (e.g. Pakistani) scams.
+English only.Scores on this dataset do not show accuracy on new or local (e.g. Pakistani) scams.
 
 ## Run locally (Python 3.12)
 ```
