@@ -800,7 +800,41 @@ with st.sidebar:
 
 page = st.session_state.page
 
-
+st.markdown("""
+<style>
+.stApp {
+    background: radial-gradient(circle at 15% 10%, #1f4a47 0%, transparent 40%),
+                radial-gradient(circle at 85% 80%, #243a5e 0%, transparent 40%),
+                #101a21 !important;
+}
+[class*="st-key-card_"] {
+    background: rgba(255,255,255,0.05) !important;
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid rgba(255,255,255,0.12) !important;
+    transition: transform .25s, box-shadow .25s, border-color .25s;
+}
+[class*="st-key-card_"]:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(101,179,161,0.20);
+    border-color: #65b3a1 !important;
+}
+.stButton button { transition: transform .2s, box-shadow .2s; }
+.stButton button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(101,179,161,0.35);
+}
+.fg-stat {
+    background: rgba(255,255,255,0.05) !important;
+    backdrop-filter: blur(14px);
+    transition: transform .25s, box-shadow .25s;
+}
+.fg-stat:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(101,179,161,0.20);
+}
+</style>
+""", unsafe_allow_html=True)
 if not BACKEND_READY:
 
     st.warning(
