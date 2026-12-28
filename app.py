@@ -800,11 +800,6 @@ with st.sidebar:
 
 page = st.session_state.page
 
-st.markdown(
-    f'<div class="fg-topbar"><div>Workspace &nbsp;›&nbsp; <strong>{escape(page)}</strong></div>'
-    '<div class="fg-env"><span class="fg-dot" style="color:#65b3a1"></span> Demo environment</div></div>',
-    unsafe_allow_html=True,
-)
 
 if not BACKEND_READY:
 
